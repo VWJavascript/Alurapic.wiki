@@ -32,3 +32,7 @@ Visual Studio Code (VSCode) um editor gratuito criado pela Microsoft disponível
 * Digamos que o TypeScript esta sendo espertinho nessa plataforma, procurando compilar apenas os módulos e componentes que são usados por **app.module.ts**.
 
 * Já o Windows e no MAC a compilação ocorre imediatamente após a criação do arquivo .ts.
+
+### Referências
+
+* [Alura](https://cursos.alura.com.br/course/angular2-parte1)
