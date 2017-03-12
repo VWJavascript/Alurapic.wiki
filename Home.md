@@ -23,7 +23,7 @@
 
 Visual Studio Code (VSCode) um editor gratuito criado pela Microsoft disponível para Windows, Linux e MAC. Por que ele é extremamente recomendado? Sua integração com TypeScript é realizada sem qualquer esforço e sem configurações adicionais.
 
-###
+### Linux
  
 * Se você criou um componente no Linux e depois o adicionou ao seu próprio módulo, sem associá-lo ao módulo principal da aplicação **app.module.ts**, os arquivos recém-criados não serão transcompilados.
 
