@@ -2,8 +2,8 @@
 
 #### Introdução
 
-* [Introdução](#home.md)
-* [NodeJS](#nodejs.md)
+* [Introdução](#home)
+* [NodeJS](#nodejs)
 
 #### Componentes
 
