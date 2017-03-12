@@ -1,5 +1,4 @@
 ## Angular 2
-***
 
 * Angular 2 é um salto interestelar na história do framework voltado para a criação de aplicações Web, que rompe definitivamente com sua versão 1.X.
 
