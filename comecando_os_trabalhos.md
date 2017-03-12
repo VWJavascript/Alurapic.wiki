@@ -1,15 +1,24 @@
 # Começando os trabalhos
 
-Fez o exercício obrigatório do primeiro capítulo e baixou o projeto que utilizaremos até final? É importante que você tenha feito ambos para garantir um ótimo começo neste treinamento.
-Com o arquivo do projeto descompactado, vamos dar uma olhada em sua estrutura. Ele possui as pastas server e client. Vimos no exercício obrigatório do capítulo que a pasta server contém o código completo do nosso servidor web que será usado pela nossa aplicação Angular. Inclusive é na pasta client que ficarão todos os arquivos do nosso projeto Angular. Sendo assim, focaremos apenas na pasta client, ignorando por enquanto a pasta server.
+* Com o arquivo do projeto descompactado, vamos dar uma olhada em sua estrutura.
 
-Dentro da pasta alurapic/client temos o arquivo index.html, a página principal da aplicação. Nela já importamos todos os scripts necessários do Angular e também já importamos os css's do Bootrap para nos auxiliar com o visual da nossa aplicação. Os scripts que devem ser importados e o conteúdo de outros arquivos de configuração que veremos são disponibilizados na própria documentação do Angular, não é necessário decorá-los.
+  - Ele possui as pastas server e client.
+  - Vimos no exercício obrigatório do capítulo que a pasta server contém o código completo do nosso servidor web que será usado pela nossa aplicação Angular.
+  - Inclusive é na pasta client que ficarão todos os arquivos do nosso projeto Angular.
+  - Sendo assim, focaremos apenas na pasta client, ignorando por enquanto a pasta server.
 
-Além da configuração em index.html, temos os arquivos package.json, systemjs.config.js, tsconfig.json e typings.json. Não se preocupe agora com esses arquivos, mas saiba que são necessários para construir aplicações com Angular.
+* Dentro da pasta **alurapic/client** temos o arquivo **index.html**, a página principal da aplicação.
 
-Um ponto importante quando usamos Angular 2 é que você não baixará mais seus arquivos do site do próprio Angular, mas do framework através do npm, o gerenciador de pacotes do Node.js que já vem com sua instalação. Assim, o uso da plataforma Node.js já não é opcional com Angular, mas uma exigência.
+  - Nela já importamos todos os scripts necessários do Angular e também já importamos os css's do Bootrap para nos auxiliar com o visual da nossa aplicação.
+  - Os scripts que devem ser importados e o conteúdo de outros arquivos de configuração que veremos são disponibilizados na própria documentação do Angular, não é necessário decorá-los.
 
-Mas como o npm saberá quais arquivos baixar? Veja que dentro da pasta alurapic/client há o arquivo package.json. Editando o arquivo vemos a seguinte declaração:
+* Além da configuração em **index.html**, temos os arquivos **package.json**, **systemjs.config.js**, **tsconfig.json** e **typings.json**.
+
+  - Não se preocupe agora com esses arquivos, mas saiba que são necessários para construir aplicações com Angular.
+
+* Um ponto importante quando usamos Angular 2 é que você não baixará mais seus arquivos do site do próprio Angular, mas do framework através do npm, o gerenciador de pacotes do Node.js que já vem com sua instalação. Assim, o uso da plataforma Node.js já não é opcional com Angular, mas uma exigência.
+
+* Mas como o **npm** saberá quais arquivos baixar? Veja que dentro da pasta **alurapic/client** há o arquivo **package.json**. Editando o arquivo vemos a seguinte declaração:
 
 ```
 {
@@ -50,14 +59,18 @@ Mas como o npm saberá quais arquivos baixar? Veja que dentro da pasta alurapic/
 }
 ```
 
-As dependências baixadas pelo npm ficam dentro da pasta alurapic/client/node_modules. No entanto, apesar do projeto já ter todos os scripts do Angular, as dependências listadas em devDependencies de package.json precisam ser baixadas em sua máquina. A razão disso é que elas são compiladas em suas máquinas. Caso tivéssemos disponibilizado as duas com o projeto, poderiam não funcionar em sua máquina, se ela fosse diferente da que eu usei ao criar o projeto.
+* As dependências baixadas pelo **npm** ficam dentro da pasta **alurapic/client/node_modules**.
 
-Contudo, antes de baixá-las, vamos subir nosso servidor web para que possamos acessar a aplicação através de http://localhost:3000. Para isso, abra seu terminal favorito e entre na pasta alurapic/server. Dentro dela, execute o seguinte comando:
+  - No entanto, apesar do projeto já ter todos os scripts do Angular, as dependências listadas em **devDependencies** de **package.json** precisam ser baixadas em sua máquina.
+  - A razão disso é que elas são compiladas em suas máquinas.
+  - Caso tivéssemos disponibilizado as duas com o projeto, poderiam não funcionar em sua máquina, se ela fosse diferente da que eu usei ao criar o projeto.
+
+* Contudo, antes de baixá-las, vamos subir nosso servidor web para que possamos acessar a aplicação através de http://localhost:3000.
+
+  - Para isso, abra seu terminal favorito e entre na pasta **alurapic/server**. Dentro dela, execute o seguinte comando:
 
 ```
 npm start
 ```
 
-Este comando fará com que o seu servidor seja iniciado permitindo acessar o conteúdo da pasta alurapic/client através do endereço http://localhost:3000.
-
-A separação clara entre client e server foi um pedido dos alunos do curso de Angular 1.X, e está realizada no curso de Angular 2.
+* Este comando fará com que o seu servidor seja iniciado permitindo acessar o conteúdo da pasta alurapic/client através do endereço http://localhost:3000.
