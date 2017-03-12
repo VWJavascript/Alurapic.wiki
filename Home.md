@@ -22,5 +22,3 @@
 #### Editor recomendado: Visual Studio Code (Gratuito)
 
 Recomendo extremamente o uso do Visual Studio Code (VSCode) um editor gratuito criado pela Microsoft disponível para Windows, Linux e MAC. Por que ele é extremamente recomendado? Sua integração com TypeScript é realizada sem qualquer esforço e sem configurações adicionais. Além disso, você terá uma paridade visual comigo.
-
-Você pode baixá-lo aqui.
