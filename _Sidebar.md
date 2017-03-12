@@ -5,6 +5,8 @@
 * [Introdução](home)
 * [NodeJS](nodejs)
 
-#### Componentes
+#### Cap01: Nosso App Alurapic
 
-#### Modulos
+* [Nosso App, Alurapic](alurapic)
+
+#### Cap02:
