@@ -20,7 +20,7 @@
 
 * Mas como o **npm** saberá quais arquivos baixar? Veja que dentro da pasta **alurapic/client** há o arquivo **package.json**. Editando o arquivo vemos a seguinte declaração:
 
-```
+    ```
 {
   "name": "client",
   "version": "1.0.0",
@@ -69,8 +69,8 @@
 
   - Para isso, abra seu terminal favorito e entre na pasta **alurapic/server**. Dentro dela, execute o seguinte comando:
 
-```
-npm start
-```
+    ```
+    npm start
+    ```
 
 * Este comando fará com que o seu servidor seja iniciado permitindo acessar o conteúdo da pasta alurapic/client através do endereço http://localhost:3000.
