@@ -1,4 +1,4 @@
-## Angular 2
+# Angular 2
 
 * Angular 2 é um salto interestelar na história do framework voltado para a criação de aplicações Web, que rompe definitivamente com sua versão 1.X.
 
@@ -19,6 +19,16 @@
 
 * Tudo que for criar em angular, crie dentro da pasta app que pode ficar dentro da pasta src
 
-#### Editor recomendado: Visual Studio Code (Gratuito)
+### Editor recomendado: Visual Studio Code (Gratuito)
 
-Recomendo extremamente o uso do Visual Studio Code (VSCode) um editor gratuito criado pela Microsoft disponível para Windows, Linux e MAC. Por que ele é extremamente recomendado? Sua integração com TypeScript é realizada sem qualquer esforço e sem configurações adicionais. Além disso, você terá uma paridade visual comigo.
+Visual Studio Code (VSCode) um editor gratuito criado pela Microsoft disponível para Windows, Linux e MAC. Por que ele é extremamente recomendado? Sua integração com TypeScript é realizada sem qualquer esforço e sem configurações adicionais.
+
+###
+ 
+* Se você criou um componente no Linux e depois o adicionou ao seu próprio módulo, sem associá-lo ao módulo principal da aplicação **app.module.ts**, os arquivos recém-criados não serão transcompilados.
+
+* Não se preocupe, porque para a aplicação funcionar você precisa associar o módulo ou o componente diretamente em **app.module.ts**.
+
+* Digamos que o TypeScript esta sendo espertinho nessa plataforma, procurando compilar apenas os módulos e componentes que são usados por **app.module.ts**.
+
+* Já o Windows e no MAC a compilação ocorre imediatamente após a criação do arquivo .ts.
