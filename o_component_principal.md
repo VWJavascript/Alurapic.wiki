@@ -8,7 +8,7 @@
 
   - Vamos criar a classe **AppComponent** no arquivo **alurapic/client/app/app.component.ts**.
 
-    ```
+    ```js
     // alurapic/client/app/app.component.ts
 
     class AppComponent {}
@@ -30,7 +30,7 @@
 
 * Utilizaremos a sintaxe de importação do sistema de módulos do ES6, para importarmos o decorator Component que está no pacote **@angular/core**:
 
-    ```
+    ```js
     // alurapic/client/app/app.component.ts
 
     import {Component} from '@angular/core';
@@ -40,7 +40,7 @@
 
 * Agora que importamos, vamos adicionar o decorator na definição da classe:
 
-    ```
+    ```js
     // alurapic/client/app/app.component.ts
 
     import {Component} from '@angular/core';
@@ -53,7 +53,7 @@
 
   - A primeira é o apelido com qual esse componente será chamado no template de outros componentes, e o segundo é o local do seu template, isto é, do arquivo HTML que define a marcação:
 
-    ```
+    ```js
     // alurapic/client/app/app.component.ts
 
     import {Component} from '@angular/core';
@@ -69,7 +69,7 @@
   - Veja que também já indicamos através de templateUrl o caminho do template utilizado pelo componente, ou seja, o código HTML que será utilizado.
   - O arquivo ainda não existe, vamos criá-lo:
 
-    ```
+    ```html
     <!-- alurapic/client/app/app.component.html -->
 
     <div class="jumbotron">
