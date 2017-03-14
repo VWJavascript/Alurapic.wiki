@@ -131,7 +131,7 @@ Podemos resolver isso importando o módulo HttpModule em AppModule. Este módulo
 
 Vamos alterar alurapic/client/app/app.module.ts:
 
-```
+```js
 // alurapic/client/app/app.module.ts
 
 import { NgModule }      from '@angular/core';
@@ -163,7 +163,7 @@ A tipagem com TypeScript consiste em adicionar : seguido do tipo da variável, i
 
 Mais simples do que a forma anterior com @Inject que utilizamos. Que tal a partir deste capítulo usarmos e abusarmos do sistema de tipos do TypeScript? Como seria a tipagem da propriedade fotos da nossa classe AppComponent? Sabemos que ela é um array que contém objetos, sendo assim, podemos fazer:
 
-```
+```js
 // alurapic/client/app/app.component.ts
 
 import { Component, Inject } from '@angular/core';
