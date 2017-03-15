@@ -1,6 +1,6 @@
 # Trabalhando ainda mais com os tipos do typescript
 
-Será que acabamos? Se você reparar bem, qual é o retorno do método transform? Lembre-se que é uma lista de fotos. Podemos tipar também o retorno do método!
+Será que acabamos? Se você reparar bem, qual é o retorno do método **transform**? Lembre-se que é uma lista de fotos. Podemos tipar também o retorno do método!
 
 ```js
 // alurapic/client/app/foto/pipes/filtro-por-titulo.ts 
