@@ -1,6 +1,6 @@
 # Criando nossos pipes
 
-Vamos criar um novo arquivo que guarda a lógica do nosso filtro, mas em qual pasta da nossa aplicação? Como esse filtro só faz sentido ser aplicado em uma lista de Fotos vamos criá-lo dentro da pasta alurapic/client/app/foto/foto.pipes.ts.
+Vamos criar um novo arquivo que guarda a lógica do nosso filtro, mas em qual pasta da nossa aplicação? Como esse filtro só faz sentido ser aplicado em uma lista de Fotos vamos criá-lo dentro da pasta **alurapic/client/app/foto/foto.pipes.ts**.
 
 ```js
 // alurapic/client/app/foto/foto.pipes.ts
@@ -20,9 +20,9 @@ export class FiltroPorTitulo {
 }
 ```
 
-A função transform recebe a lista de fotos que desejamos filtrar e como segundo parâmetro o critério do filtro. Ainda não implementamos nossa função totalmente, estamos apenas exibindo os dados via console para entendermos os parâmetros da função.
+A função **transform** recebe a lista de fotos que desejamos filtrar e como segundo parâmetro o critério do filtro. Ainda não implementamos nossa função totalmente, estamos apenas exibindo os dados via console para entendermos os parâmetros da função.
 
-Agora, precisamos declarar nosso FiltroPorTitulo como fazendo parte do módulo FotoModule. Inclusive, se quisermos que outros módulos tenham acesso ao nosso pipe também precisamos adicioná-la no array de exports:
+Agora, precisamos declarar nosso **FiltroPorTitulo** como fazendo parte do módulo **FotoModule**. Inclusive, se quisermos que outros módulos tenham acesso ao nosso **pipe** também precisamos adicioná-la no array de exports:
 
 ```js
 // alurapic/client/app/foto/foto.module.ts
@@ -40,7 +40,7 @@ import { FiltroPorTitulo } from './foto.pipes';
 export class FotoModule { }
 ```
 
-Vamos testar? E... Ops! Nossa lista não é mais exibida. O problema é que todo pipe criado por nós deve ter o método transform. Será que eu escrevi errado? Pois é, eu escrevi transforma. Vamos corrigir.
+Vamos testar? E... Ops! Nossa lista não é mais exibida. O problema é que todo pipe criado por nós deve ter o método **transform**. Será que eu escrevi errado? Pois é, eu escrevi transforma. Vamos corrigir.
 
 ```js
 // alurapic/client/app/foto/foto.pipes.ts
@@ -62,7 +62,7 @@ Excelente, apesar da nossa lista de fotos ainda não ser exibida, não recebemos
 
 ### As coisas não se encaixam? Que tal um interface type?
 
-O problema é que o TypeScript não sabe que a classe do nosso Pipe deve implementar o método transform, muito menos que este método deve receber dois parâmetros. Quem dera que pudéssemos chegar para nossa classe e dizer: "olha classe, você é obrigada a ter o método transform, caso contrário o compilador do TypeScript não vai compilá-la". Surpresa! Isso é possível, vejamos o código:
+O problema é que o **TypeScript** não sabe que a classe do nosso **Pipe** deve implementar o método **transform**, muito menos que este método deve receber dois parâmetros. Quem dera que pudéssemos chegar para nossa classe e dizer: "olha classe, você é obrigada a ter o método **transform**, caso contrário o compilador do TypeScript não vai compilá-la". Surpresa! Isso é possível, vejamos o código:
 
 ```js
 // alurapic/client/app/foto/foto.pipes.ts
@@ -80,7 +80,7 @@ export class FiltroPorTitulo implements PipeTransform {
 }
 ```
 
-Importamos em nosso código a interface PipeTransform, inclusive fizemos com que nossa classe implemente essa interface. Uma interface no TypeScript é um arquivo que indica as obrigações (contratos) que uma classe deve ter. Na definição da interface PipeTransform, criada pela equipe do Angular, toda classe que assinar esse contrato, isto é, que implemente esta interface, obrigatoriamente deve ter o método transform, caso contrário o TypeScript não compilará o arquivo e exibirá no seu console que ferimos essa obrigatoriedade (quebra de um contrato).
+Importamos em nosso código a interface **PipeTransform**, inclusive fizemos com que nossa classe implemente essa interface. Uma **interface** no TypeScript é um arquivo que indica as obrigações (contratos) que uma classe deve ter. Na definição da **interface PipeTransform**, criada pela equipe do Angular, toda classe que assinar esse contrato, isto é, que implemente esta interface, obrigatoriamente deve ter o método **transform**, caso contrário o TypeScript não compilará o arquivo e exibirá no seu console que ferimos essa obrigatoriedade (quebra de um contrato).
 
 Vamos alterar o nome do método para tranforma novamente:
 
@@ -108,7 +108,7 @@ client/app/foto/pipes/filtro-por-titulo.ts(5,14): error TS2420: Class 'FiltroPor
   Property 'transform' is missing in type 'FiltroPorTitulo'.
 ```
 
-Perfeito! O TypeScript está nos informando que nossa classe FiltroPorTitulo incorretamente implementa PipeTransform e que transform está faltando. Vamos corrigir nosso método e tipar todos os seus parâmetros, inclusive o retorno:
+Perfeito! O **TypeScript** está nos informando que nossa classe FiltroPorTitulo incorretamente implementa **PipeTransform** e que transform está faltando. Vamos corrigir nosso método e tipar todos os seus parâmetros, inclusive o retorno:
 
 ```js
 // alurapic/client/app/foto/foto.pipes.ts
