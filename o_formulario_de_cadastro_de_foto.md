@@ -1,6 +1,6 @@
 # O formulário de cadastro de foto
 
-Vamos alterar nosso componente CadastroComponent e adicionar um formulário ao seu template, inclusive colocaremos os botões "salvar" e "voltar". Apagando seu conteúdo e adicionando o novo:
+Vamos alterar nosso componente **CadastroComponent** e adicionar um formulário ao seu template, inclusive colocaremos os botões "salvar" e "voltar". Apagando seu conteúdo e adicionando o novo:
 
 ```html
 alurapic/client/app/cadastro/cadastro.component.html
@@ -37,7 +37,7 @@ Com o servidor rodando, basta recarregarmos nossa página e clicarmos no botão 
 
 ### Data binding resolve?
 
-Com o formulário pronto, precisamos capturar a entrada do usuário para então pensar na solução de envio para o servidor. Na definição de CadastroComponent vamos adicionar a propriedade foto, um objeto que receberá os dados inseridos pelo usuário:
+Com o formulário pronto, precisamos capturar a entrada do usuário para então pensar na solução de envio para o servidor. Na definição de **CadastroComponent** vamos adicionar a propriedade foto, um objeto que receberá os dados inseridos pelo usuário:
 
 ```js
 // alurapic/client/app/cadastro/cadastro.component.ts
@@ -56,7 +56,7 @@ export class CadastroComponent {
 }
 ```
 
-Precisamos agora realizar uma associação dos input's do formulário com CadastroComponent, mais notadamente na propriedade foto. Já aprendemos a realizar data binding, tanto com Expression Language ou com a sintaxe especial que usa o atributo entre colchetes. Para poluir menos a marcação da nossa página, usarei a segunda forma. Mas em qual atributo dos input's? Sabemos essas tag's de entrada guardam seu valor no atributo value. Achamos o alvo da nossa associação:
+Precisamos agora realizar uma associação dos input's do formulário com **CadastroComponent**, mais notadamente na propriedade foto. Já aprendemos a realizar **data binding**, tanto com Expression Language ou com a sintaxe especial que usa o atributo entre colchetes. Para poluir menos a marcação da nossa página, usarei a segunda forma. Mas em qual atributo dos input's? Sabemos essas tag's de entrada guardam seu valor no atributo value. Achamos o alvo da nossa associação:
 
 ```html
 <!-- alurapic/client/app/cadastro/components/cadastro.html -->
@@ -141,9 +141,9 @@ export class FotoComponent {
 }
 ```
 
-E se no lugar de adicionarmos no objeto foto de CadastroComponent todas as propriedades que uma foto deve ter e passarmos a usar em seu lugar uma instância de FotoComponent? Não precisaríamos nos preocupar com adicionar as propriedades, e ainda poderíamos pegar carona no tipagem do TypeScript e usufruir do autocomplete do nosso editor.
+E se no lugar de adicionarmos no objeto foto de **CadastroComponent** todas as propriedades que uma foto deve ter e passarmos a usar em seu lugar uma instância de **FotoComponent**? Não precisaríamos nos preocupar com adicionar as propriedades, e ainda poderíamos pegar carona no tipagem do TypeScript e usufruir do autocomplete do nosso editor.
 
-Já adicionamos nos capítulos anteriores a propriedade descricao em FotoComponent. Contudo ela não usou o decorator Input pois não queremos que a descrição seja passada para nosso componente através de <foto descricao="descricao qualquer"></descricao>.
+Já adicionamos nos capítulos anteriores a propriedade descricao em **FotoComponent**. Contudo ela não usou o decorator **Input** pois não queremos que a descrição seja passada para nosso componente através de **<foto descricao="descricao qualquer"></descricao>**.
 
 ```js
 // alurapic/client/app/foto/foto.component.ts
@@ -163,7 +163,7 @@ export class FotoComponent {
 }
 ```
 
-Veja que já inicializamos com uma string vazia cada propriedade para evitar que undefined seja exibida no formulário. Agora, vamos alterar CadastroComponent e alterar o tipo da propriedade foto de Object para FotoComponent:
+Veja que já inicializamos com uma string vazia cada propriedade para evitar que undefined seja exibida no formulário. Agora, vamos alterar **CadastroComponent** e alterar o tipo da propriedade foto de Object para FotoComponent:
 
 ```js
 // alurapic/client/app/cadastro/cadastro.component.ts
