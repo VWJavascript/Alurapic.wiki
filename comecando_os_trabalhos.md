@@ -2,9 +2,9 @@
 
 * Com o arquivo do projeto descompactado, vamos dar uma olhada em sua estrutura.
 
-  - Ele possui as pastas server e client.
-  - Vimos no exercício obrigatório do capítulo que a pasta server contém o código completo do nosso servidor web que será usado pela nossa aplicação Angular.
-  - Inclusive é na pasta client que ficarão todos os arquivos do nosso projeto Angular.
+  - Ele possui as pastas **server** e **client**.
+  - Vimos no exercício obrigatório do capítulo que a pasta **server** contém o código completo do nosso servidor web que será usado pela nossa aplicação Angular.
+  - Inclusive é na pasta **client** que ficarão todos os arquivos do nosso projeto Angular.
   - Sendo assim, focaremos apenas na pasta client, ignorando por enquanto a pasta server.
 
 * Dentro da pasta **alurapic/client** temos o arquivo **index.html**, a página principal da aplicação.
