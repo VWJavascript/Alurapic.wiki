@@ -25,7 +25,7 @@ Se tornarmos essa marcação um componente, poderemos ter algo do tipo:
 </painel>
 ```
 
-Já sabemos fazer isso, inclusive é uma boa hora para lembrarmos do que aprendemos. Vamos criar um novo componente, o PainelComponent:
+Já sabemos fazer isso, inclusive é uma boa hora para lembrarmos do que aprendemos. Vamos criar um novo componente, o **PainelComponent**:
 
 ```js
 // alurapic/client/app/painel/painel.component.ts
@@ -57,7 +57,7 @@ E claro, seu template:
 </div>
 ```
 
-Lembre-se que é uma boa prática criarmos um módulo para este componente. Vamos criá-lo:
+Lembre-se que é uma boa prática criarmos um **módulo** para este componente. Vamos criá-lo:
 
 ```js
 // alurapic/client/app/painel/painel.module.ts
@@ -72,7 +72,7 @@ import { PainelComponent } from './painel.component';
 export class PainelModule { }
 ```
 
-Por fim, vamos importá-lo em AppModule:
+Por fim, vamos importá-lo em **AppModule**:
 
 ```js
 // alurapic/client/app/app.module.ts
@@ -94,8 +94,7 @@ import { PainelModule } from './painel/painel.module';
 export class AppModule { }
 ```
 
-Falta mais alguma coisa? Sim, precisamos alterar alurapic/client/app/app.component.html para que faça uso do painel. Aliás, quando formos iterar na lista de fotos, criaremos um painel para cada foto. Sendo assim, a diretiva ngFor sai de <foto> e passa para <painel>:
-
+Falta mais alguma coisa? Sim, precisamos alterar **alurapic/client/app/app.component.html** para que faça uso do painel. Aliás, quando formos iterar na lista de fotos, criaremos um painel para cada foto. Sendo assim, a diretiva **ngFor** sai de **<foto>** e passa para **<painel>**:
 
 ```html
 <!-- alurapic/client/app/principal/components/principal.html -->
@@ -117,7 +116,7 @@ Ops! Ao testar, vemos que apenas o título do painel é preenchido e que todo se
 
 ![image](https://cloud.githubusercontent.com/assets/14116020/23884339/d3c4ce62-084a-11e7-9673-1666599a15e6.png)
 
-Isso acontece porque não indicamos onde o componente Painel deve manter seu conteúdo. Fazemos isso adicionando o componente <ng-content> na marcação do template:
+Isso acontece porque não indicamos onde o componente Painel deve manter seu conteúdo. Fazemos isso adicionando o componente **<ng-content>** na marcação do template:
 
 ```html
 <!-- alurapic/client/app/painel/painel.component.html -->
