@@ -1,6 +1,6 @@
 # Executando a app
 
-Ainda falta mais um detalhe: como o Angular sabe que deve carregar AppModule assim que a nossa aplicação iniciar? Se abrirmos o arquivo de configuração alurapic/client/systemjs.config.js temos o seguinte trecho de código:
+Ainda falta mais um detalhe: como o Angular sabe que deve carregar **AppModule** assim que a nossa aplicação iniciar? Se abrirmos o arquivo de configuração **alurapic/client/systemjs.config.js** temos o seguinte trecho de código:
 
 ```js
 // código anterior omitido
@@ -12,7 +12,7 @@ packages: {
 // código posterior omitido
 ```
 
-Você deve lembrar que é papel do loader carregar os módulos da aplicação. No caso, usamos como module loader o Systemjs. Nesse arquivo indicamos para o loader que ele deve carregar o arquivo app/main.js. Este arquivo é uma espécie de boot da nossa aplicação. É dentro dele que indicaremos que o módulo AppModule deve ser carregado primeiro. Sendo assim, vamos criá-lo, mas claro, usando a extensão .ts:
+Você deve lembrar que é papel do **loader** carregar os módulos da aplicação. No caso, usamos como module **loader** o **Systemjs**. Nesse arquivo indicamos para o **loader** que ele deve carregar o arquivo **app/main.js**. Este arquivo é uma espécie de boot da nossa aplicação. É dentro dele que indicaremos que o módulo **AppModule** deve ser carregado primeiro. Sendo assim, vamos criá-lo, mas claro, usando a extensão .ts:
 
 ```js
 // alurapic/client/app/main.ts
@@ -20,9 +20,9 @@ Você deve lembrar que é papel do loader carregar os módulos da aplicação. N
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 ```
 
-A primeira coisa que fizemos foi importar platformBrowserDynamic. É uma instância dessa classe que será responsável pelo carregamento do nosso AppModule. Por exemplo, se estivéssemos criando uma aplicação híbrida com Ionic 2, carregaríamos nosso módulo de outra forma.
+A primeira coisa que fizemos foi importar **platformBrowserDynamic**. É uma instância dessa classe que será responsável pelo carregamento do nosso **AppModule**. Por exemplo, se estivéssemos criando uma aplicação híbrida com Ionic 2, carregaríamos nosso módulo de outra forma.
 
-É claro, agora precisamos importar nosso módulo AppModule:
+É claro, agora precisamos importar nosso módulo **AppModule**:
 
 ```js
 // alurapic/client/app/main.ts
@@ -31,7 +31,7 @@ import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { AppModule } from './app.module';
 ```
 
-Por fim, vamos criar uma instância de platformBrowserDynamic. Como não faz sentido reatribuirmos o valor dessa variável, usaremos o modificador const do ES6:
+Por fim, vamos criar uma instância de **platformBrowserDynamic**. Como não faz sentido reatribuirmos o valor dessa variável, usaremos o modificador **const** do ES6:
 
 ```js
 // alurapic/client/app/main.ts
@@ -52,7 +52,7 @@ const platform = platformBrowserDynamic();
 platform.bootstrapModule(AppModule);
 ```
 
-Prontinho. Agora que já temos tudo no lugar, precisamos indicar para a biblioteca Systemjs lá em index.htmlque ela deve carregar o módulo alurapic/client/app. Ele procurará automaticamente o arquivo main.js para nós:
+Prontinho. Agora que já temos tudo no lugar, precisamos indicar para a biblioteca **Systemjs** lá em **index.html** que ela deve carregar o módulo **alurapic/client/app**. Ele procurará automaticamente o arquivo **main.js** para nós:
 
 ```html
 <!-- alurapic/client/index.html -->
@@ -87,7 +87,7 @@ Prontinho. Agora que já temos tudo no lugar, precisamos indicar para a bibliote
 </html>
 ```
 
-Só faltou indicarmos que AppComponent deve ser exibido em index.html. Para isso, usamos seu seletor:
+Só faltou indicarmos que **AppComponent** deve ser exibido em **index.html**. Para isso, usamos seu seletor:
 
 ```html
 <!-- alurapic/client/index.html -->
@@ -101,6 +101,6 @@ Só faltou indicarmos que AppComponent deve ser exibido em index.html. Para isso
 </html>
 ```
 
-E agora? Como testar nossa aplicação? Precisamos de um servidor. Esse servidor pode ser de qualquer linguagem, mas já temos um criado em alurapic/server. É um servidor feito em Node.js que compartilhará a pasta aluraframe/client assim que for iniciado. Inclusive, ele possui um conjunto de API's e trabalha com um banco de dados para que nossa aplicação fique mais próxima de uma aplicação real.
+E agora? Como testar nossa aplicação? Precisamos de um servidor. Esse servidor pode ser de qualquer linguagem, mas já temos um criado em **alurapic/server**. É um servidor feito em **Node.js** que compartilhará a pasta **aluraframe/client** assim que for iniciado. Inclusive, ele possui um conjunto de API's e trabalha com um banco de dados para que nossa aplicação fique mais próxima de uma aplicação real.
 
 Para isso, precisaremos abrir outro terminal. Não podemos fechar aquele que abrimos porque então perderemos a compilação em tempo real dos nosso arquivos .ts.
