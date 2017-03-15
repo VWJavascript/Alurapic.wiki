@@ -11,3 +11,4 @@
 * [Cap05 - Pipes](cap05)
 * [Cap06 - Formularios](cap06)
 * [Cap07 - Validando Formularios](cap07)
+* [Cap08 - Encapsulando nossa view](cap08)
