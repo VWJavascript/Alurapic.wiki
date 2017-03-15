@@ -20,7 +20,7 @@
 
 * Mas como o **npm** saberá quais arquivos baixar? Veja que dentro da pasta **alurapic/client** há o arquivo **package.json**. Editando o arquivo vemos a seguinte declaração:
 
-    ```
+```
 {
   "name": "client",
   "version": "1.0.0",
