@@ -1,6 +1,6 @@
 # Compondo validadores
 
-Agora tenho a seguinte pergunta: e se quisermos que o campo titulo, além de obrigatório, tenha como tamanho mínimo quatro dígitos? Para isso, podemos usar Validators.minLength que já vem com o Angular. Porém, perceba que queremos aplicar duas validações para o mesmo campo, isto é, queremos compor uma validação que é composta por outras duas:
+Agora tenho a seguinte pergunta: e se quisermos que o campo titulo, além de obrigatório, tenha como tamanho mínimo quatro dígitos? Para isso, podemos usar **Validators.minLength** que já vem com o Angular. Porém, perceba que queremos aplicar duas validações para o mesmo campo, isto é, queremos compor uma validação que é composta por outras duas:
 
 ```js
 // alurapic/client/app/cadastro/cadastro.component.ts
