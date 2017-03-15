@@ -9,3 +9,4 @@
 * [Cap03 - Consumindo uma API](cap03)
 * [Cap04 - Single Page Application e Routes](cap04)
 * [Cap05 - Pipes](cap05)
+* [Cap06 - Formularios](cap06)
