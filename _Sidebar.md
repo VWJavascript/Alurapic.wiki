@@ -10,3 +10,4 @@
 * [Cap04 - Single Page Application e Routes](cap04)
 * [Cap05 - Pipes](cap05)
 * [Cap06 - Formularios](cap06)
+* [Cap07 - Validando Formularios](cap07)
