@@ -16,4 +16,5 @@
 * [Cap10 - Delete da API](cap10)
 * [Cap11 - Edit API](cap11)
 * [Cap12 - Modificadores de acesso e Encapsulamento](cap12)
-* [Cap12 - Mais componentes](cap13)
+* [Cap13 - Mais componentes](cap13)
+* [Cap14 - Jquery](cap14)
