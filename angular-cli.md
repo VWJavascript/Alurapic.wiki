@@ -1,6 +1,6 @@
 # Angular-CLI
 
-Muitos alunos estão ansiosos pelo Angular CLI que ainda esta em versão beta. Para satisfazer esses alunos, ensinarei como instalar o Angular CLI BETA e utilizá-lo. Inclusive no final você terá acesso a um link com o projeto dentro da estrutura do Angular CLI! Como temos apenas a explicação textual, fica fácil atualizar as explicações caso o beta seja alterado.
+Muitos alunos estão ansiosos pelo Angular CLI que ainda esta em versão beta. Para satisfazer esses alunos, ensinarei como instalar o Angular CLI BETA e utilizá-lo.
 
 ### Instalando o Angular CLI globalmente
 
