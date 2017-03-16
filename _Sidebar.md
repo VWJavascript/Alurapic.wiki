@@ -14,3 +14,4 @@
 * [Cap08 - Encapsulando Styles](cap08)
 * [Cap09 - Serviços](cap09)
 * [Cap10 - Delete da API](cap10)
+* [Cap11 - Edit API](cap11)
