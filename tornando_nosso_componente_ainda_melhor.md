@@ -51,30 +51,11 @@ Por fim, que tal usarmos nosso botão em CadastroComponent? Vamos substituir nos
 
 Agora temos um botão genérico que podemos usar em vários lugares da nossa aplicação.
 
-### Obs: Dado do evento
+### Obs: Enviando dados com evento
 
-```js
-import { Component, Output, EventEmitter } from '@angular/core';
+Quando um evento é disparado, podemos transferir com o evento um dado. Quem responder ao evento, terá acesso ao dado. Que tal vermos esse processo para sabermos ainda mais sobre eventos customizado?
 
-@Component({
-  selector: 'meuComponente',
-  templateUrl: './meu-component.html'
-})
-class MeuComponent { 
-
-   @Output meuEvento = new EventEmitter();
-
-   executaAcao() {
-       // como dispara o evento aqui?
-   }
-}
-```
-
-No método executaAcao, como disparamos o evento meuEvento? Ele não receberá nenhum parâmetro ou null.
-
-Quando um evento é disparado, podemos transferir com o evento um dado. Que tal vermos esse processo para sabermos ainda mais sobre eventos customizado?
-
-Primeiro, vamos definir o tipo do nosso EventEmitter. Ele será do tipo number. É o tipo que definimos no generic do EventEmitter que define o tipo aceito pelo seu método emit:
+Quando disponibilizamos um dado com um evento customizado, é uma boa prática definirmos o tipo da instância de EventEmitter. A vantagem disso é que o tipo passado para a generic de EventEmitter faz com que o método emit aceite apenas dados desse tipo:
 
 ```js
 import { Component, Output, EventEmitter } from '@angular/core';
@@ -106,7 +87,7 @@ Dentro do template de outro componente qualquer, usamos nosso componente atravé
 <meuComponent meuEvento="metodoQualquerdoComponent($event)"></meuComponent>
 ```
 
-Veja que o método recebe $event. Sendo assim, no método do componente se fizermos:
+Veja que associamos ao meuEvento um método de um componente, no caso aquele cujo template utilizou meuComponent. Como meuComponet em sua definição dispara um evento click que por debaixo dos panos chama this.meuEvento.emit(10), assim que for disparado, chamará o método definido em meuEvento do nosso componente. Este método tem acesso a $event. Sendo assim, no método, $event passa a ser o dado que disponibilizamos.
 
 ```js
 metodoQualquerDoComponent(event) {
