@@ -15,3 +15,4 @@
 * [Cap09 - Serviços](cap09)
 * [Cap10 - Delete da API](cap10)
 * [Cap11 - Edit API](cap11)
+* [Cap12 - Modificadores de acesso e Encapsulamento](cap12)
