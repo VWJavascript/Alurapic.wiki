@@ -4,6 +4,7 @@
 
 * [Introdução](home)
 * [NodeJS](nodejs)
+* [Angular-CLI](angular-cli)
 * [Cap01 - Nosso App Alurapic](cap01)
 * [Cap02 - Componentes](cap02)
 * [Cap03 - Consumindo uma API](cap03)
